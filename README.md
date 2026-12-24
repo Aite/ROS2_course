@@ -31,6 +31,7 @@ Built for IT-faculty students (2nd/3rd year) who know Python and algorithms — 
 ```
 syllabus.md       course overview: outcomes, architecture, rubrics, hardware BOM, instructor notes
 labs/week-1.md … week-8.md   one lab brief per session
+mentor/           club-side artifacts (start with hardware-checklist.md — verify what the club owns)
 CLAUDE.md         working notes for AI-assisted maintenance of these materials
 ```
 

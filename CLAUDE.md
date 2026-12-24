@@ -18,6 +18,7 @@ Ubuntu 24.04 LTS · ROS 2 **Jazzy** LTS (chosen Dec 2026 over near-EOL Humble an
 
 - `syllabus.md` — philosophy, outcomes, stack, architecture diagram, week table, capstone rubric, hardware BOM, instructor notes, sources
 - `labs/week-1.md` … `labs/week-8.md` — lab briefs
+- `mentor/hardware-checklist.md` — inventory verification sheet: alternatives grouped per functional need, impact-if-missing map, shopping priorities. Keep consistent with the syllabus BOM (§8) when either changes
 
 ## Content conventions
 
